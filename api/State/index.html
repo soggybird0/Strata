@@ -86,8 +86,8 @@ replication do the rest.
 :::danger Type solver required
 Autocomplete needs the new Luau type solver. Runtime works without it.
 :::"><link data-rh="true" rel="canonical" href="https://soggybird0.github.io/Strata/api/State"><link data-rh="true" rel="alternate" href="https://soggybird0.github.io/Strata/api/State" hreflang="en"><link data-rh="true" rel="alternate" href="https://soggybird0.github.io/Strata/api/State" hreflang="x-default"><link rel="stylesheet" href="/Strata/assets/css/styles.5ec48d9a.css">
-<script src="/Strata/assets/js/runtime~main.63edaba7.js" defer="defer"></script>
-<script src="/Strata/assets/js/main.d6ba23c4.js" defer="defer"></script>
+<script src="/Strata/assets/js/runtime~main.9b5a40e2.js" defer="defer"></script>
+<script src="/Strata/assets/js/main.9dc43647.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -151,7 +151,7 @@ syntax</strong>: nodes hand out pre-bound functions, so <code>S.coins.get()</cod
     
   
 
-</div></header><h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="properties">Properties<a href="#properties" class="hash-link" aria-label="Direct link to Properties" title="Direct link to Properties" translate="no">​</a></h2><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="changed"><code style="text-decoration:none">changed</code><a href="#changed" class="hash-link" aria-label="Direct link to changed" title="Direct link to changed" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L203"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.<!-- -->changed<!-- -->:<!-- --> </code> <code class="blue_P4bS"><a style="text-decoration:underline;color:inherit" href="/Strata/api/Strata#Signal">Signal</a></code></div><div>
+</div></header><h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="properties">Properties<a href="#properties" class="hash-link" aria-label="Direct link to Properties" title="Direct link to Properties" translate="no">​</a></h2><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="changed"><code style="text-decoration:none">changed</code><a href="#changed" class="hash-link" aria-label="Direct link to changed" title="Direct link to changed" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L204"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.<!-- -->changed<!-- -->:<!-- --> </code> <code class="blue_P4bS"><a style="text-decoration:underline;color:inherit" href="/Strata/api/Strata#Signal">Signal</a></code></div><div>
 <p>
   A signal that fires when this node's value changes. Unlike <a href="/Strata/api/State#observe">State.observe</a>
   it does not fire for the current value on connect.
@@ -164,7 +164,7 @@ syntax</strong>: nodes hand out pre-bound functions, so <code>S.coins.get()</cod
 S<span class="token punctuation">.</span>coins<span class="token punctuation">.</span>changed<span class="token punctuation">:</span><span class="token function">once</span><span class="token punctuation">(</span><span class="token keyword">function</span><span class="token punctuation">(</span>New<span class="token punctuation">)</span> <span class="token keyword">end</span><span class="token punctuation">)</span>
 <span class="token keyword">local</span> New<span class="token punctuation">,</span> Old <span class="token operator">=</span> S<span class="token punctuation">.</span>coins<span class="token punctuation">.</span>changed<span class="token punctuation">:</span><span class="token function">wait</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
 </code></pre>
-</div><h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="functions">Functions<a href="#functions" class="hash-link" aria-label="Direct link to Functions" title="Direct link to Functions" translate="no">​</a></h2><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="get"><code style="text-decoration:none">get</code><a href="#get" class="hash-link" aria-label="Direct link to get" title="Direct link to get" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L255"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">get</code><code>(</code><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
+</div><h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="functions">Functions<a href="#functions" class="hash-link" aria-label="Direct link to Functions" title="Direct link to Functions" translate="no">​</a></h2><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="get"><code style="text-decoration:none">get</code><a href="#get" class="hash-link" aria-label="Direct link to get" title="Direct link to get" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L258"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">get</code><code>(</code><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
 <p>The value at this node, or <code>nil</code> if there is none.</p>
 </span></span></div><div>
 <p>Returns the current value at this node.</p>
@@ -172,11 +172,11 @@ S<span class="token punctuation">.</span>coins<span class="token punctuation">.<
 <pre class="language-lua"><code class="language-lua"><span class="token keyword">local</span> coins <span class="token operator">=</span> S<span class="token punctuation">.</span>coins<span class="token punctuation">.</span><span class="token function">get</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
 <span class="token keyword">local</span> stats <span class="token operator">=</span> S<span class="token punctuation">.</span>stats<span class="token punctuation">.</span><span class="token function">get</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="snapshot"><code style="text-decoration:none">snapshot</code><a href="#snapshot" class="hash-link" aria-label="Direct link to snapshot" title="Direct link to snapshot" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#dc0073;color:#dc0073">Tables</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L271"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">snapshot</code><code>(</code><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="snapshot"><code style="text-decoration:none">snapshot</code><a href="#snapshot" class="hash-link" aria-label="Direct link to snapshot" title="Direct link to snapshot" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#dc0073;color:#dc0073">Tables</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L274"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">snapshot</code><code>(</code><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
 <p>A copy of the value.</p>
 </span></span></div><div>
 <p>Returns a deep copy of this node that you can keep or change without touching the real data.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="set"><code style="text-decoration:none">set</code><a href="#set" class="hash-link" aria-label="Direct link to set" title="Direct link to set" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L293"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">set</code><code>(</code><div class="inset_uKQm"><div><code>Value<!-- -->: </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="set"><code style="text-decoration:none">set</code><a href="#set" class="hash-link" aria-label="Direct link to set" title="Direct link to set" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L296"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">set</code><code>(</code><div class="inset_uKQm"><div><code>Value<!-- -->: </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
 <p>The new value.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
 <p>The new value.</p>
@@ -185,7 +185,7 @@ S<span class="token punctuation">.</span>coins<span class="token punctuation">.<
 <p>Setting the root expects a table.</p>
 <pre class="language-lua"><code class="language-lua">S<span class="token punctuation">.</span>coins<span class="token punctuation">.</span><span class="token function">set</span><span class="token punctuation">(</span><span class="token number">50</span><span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="update"><code style="text-decoration:none">update</code><a href="#update" class="hash-link" aria-label="Direct link to update" title="Direct link to update" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L326"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">update</code><code>(</code><div class="inset_uKQm"><div><code>Updater<!-- -->: </code><code class="purple_ieR2">(</code><code>Current<!-- -->: </code><code class="blue_P4bS">T</code><code class="purple_ieR2">)</code><code class="purple_ieR2"> → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="update"><code style="text-decoration:none">update</code><a href="#update" class="hash-link" aria-label="Direct link to update" title="Direct link to update" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L329"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">update</code><code>(</code><div class="inset_uKQm"><div><code>Updater<!-- -->: </code><code class="purple_ieR2">(</code><code>Current<!-- -->: </code><code class="blue_P4bS">T</code><code class="purple_ieR2">)</code><code class="purple_ieR2"> → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
 <p>Receives the current value and returns the new one.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
 <p>The new value.</p>
@@ -195,7 +195,7 @@ S<span class="token punctuation">.</span>coins<span class="token punctuation">.<
 	<span class="token keyword">return</span> coins <span class="token operator">+</span> <span class="token number">10</span>
 <span class="token keyword">end</span><span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="mutate"><code style="text-decoration:none">mutate</code><a href="#mutate" class="hash-link" aria-label="Direct link to mutate" title="Direct link to mutate" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#dc0073;color:#dc0073">Tables</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L345"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">mutate</code><code>(</code><div class="inset_uKQm"><div><code>Mutator<!-- -->: </code><code class="purple_ieR2">(</code><code>Target<!-- -->: </code><code class="blue_P4bS">T</code><code class="purple_ieR2">)</code><code class="purple_ieR2"> → </code><code class="purple_ieR2">(</code><code class="purple_ieR2">)</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="mutate"><code style="text-decoration:none">mutate</code><a href="#mutate" class="hash-link" aria-label="Direct link to mutate" title="Direct link to mutate" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#dc0073;color:#dc0073">Tables</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L348"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">mutate</code><code>(</code><div class="inset_uKQm"><div><code>Mutator<!-- -->: </code><code class="purple_ieR2">(</code><code>Target<!-- -->: </code><code class="blue_P4bS">T</code><code class="purple_ieR2">)</code><code class="purple_ieR2"> → </code><code class="purple_ieR2">(</code><code class="purple_ieR2">)</code><span class="inlineDescription_G7Er">-- <span>
 <p>Receives the table to change in place.</p>
 </span></span></div></div><code>) → </code><code>(</code><code>)</code></div><div>
 <p>Changes several fields of a table at once. Strata works out what changed and replicates only that. Throws on the client.</p>
@@ -204,7 +204,7 @@ S<span class="token punctuation">.</span>coins<span class="token punctuation">.<
 	stats<span class="token punctuation">.</span>xp <span class="token operator">=</span> <span class="token number">0</span>
 <span class="token keyword">end</span><span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="observe"><code style="text-decoration:none">observe</code><a href="#observe" class="hash-link" aria-label="Direct link to observe" title="Direct link to observe" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L372"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">observe</code><code>(</code><div class="inset_uKQm"><div><code>Listener<!-- -->: </code><code class="purple_ieR2">(</code><div class="inset_uKQm"><code>Value<!-- -->: </code><code class="blue_P4bS">T</code><code class="purple_ieR2">,</code></div><div class="inset_uKQm"><code>Old<!-- -->: </code><code class="blue_P4bS">T?</code></div><code class="purple_ieR2">)</code><code class="purple_ieR2"> → </code><code class="purple_ieR2">(</code><code class="purple_ieR2">)</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="observe"><code style="text-decoration:none">observe</code><a href="#observe" class="hash-link" aria-label="Direct link to observe" title="Direct link to observe" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L375"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">observe</code><code>(</code><div class="inset_uKQm"><div><code>Listener<!-- -->: </code><code class="purple_ieR2">(</code><div class="inset_uKQm"><code>Value<!-- -->: </code><code class="blue_P4bS">T</code><code class="purple_ieR2">,</code></div><div class="inset_uKQm"><code>Old<!-- -->: </code><code class="blue_P4bS">T?</code></div><code class="purple_ieR2">)</code><code class="purple_ieR2"> → </code><code class="purple_ieR2">(</code><code class="purple_ieR2">)</code><span class="inlineDescription_G7Er">-- <span>
 <p>Called with the new value and the old one.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS"><a style="text-decoration:underline;color:inherit" href="/Strata/api/Strata#Connection">Connection</a></code><span class="inlineDescription_G7Er">-- <span>
 <p>Call <code>disconnect</code> on it to stop listening.</p>
@@ -218,7 +218,7 @@ S<span class="token punctuation">.</span>coins<span class="token punctuation">.<
 
 Connection<span class="token punctuation">.</span><span class="token function">disconnect</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="increment"><code style="text-decoration:none">increment</code><a href="#increment" class="hash-link" aria-label="Direct link to increment" title="Direct link to increment" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L408"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">increment</code><code>(</code><div class="inset_uKQm"><div><code>By<!-- -->: </code><code class="blue_P4bS">number?</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="increment"><code style="text-decoration:none">increment</code><a href="#increment" class="hash-link" aria-label="Direct link to increment" title="Direct link to increment" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L411"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">increment</code><code>(</code><div class="inset_uKQm"><div><code>By<!-- -->: </code><code class="blue_P4bS">number?</code><span class="inlineDescription_G7Er">-- <span>
 <p>How much to add. Defaults to <code>1</code>.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">number</code><span class="inlineDescription_G7Er">-- <span>
 <p>The new value.</p>
@@ -230,7 +230,7 @@ Connection<span class="token punctuation">.</span><span class="token function">d
 <pre class="language-lua"><code class="language-lua">S<span class="token punctuation">.</span>coins<span class="token punctuation">.</span><span class="token function">increment</span><span class="token punctuation">(</span><span class="token number">25</span><span class="token punctuation">)</span>
 S<span class="token punctuation">.</span>stats<span class="token punctuation">.</span>kills<span class="token punctuation">.</span><span class="token function">increment</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token comment">-- adds 1</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="decrement"><code style="text-decoration:none">decrement</code><a href="#decrement" class="hash-link" aria-label="Direct link to decrement" title="Direct link to decrement" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L433"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">decrement</code><code>(</code><div class="inset_uKQm"><div><code>By<!-- -->: </code><code class="blue_P4bS">number?</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="decrement"><code style="text-decoration:none">decrement</code><a href="#decrement" class="hash-link" aria-label="Direct link to decrement" title="Direct link to decrement" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L436"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">decrement</code><code>(</code><div class="inset_uKQm"><div><code>By<!-- -->: </code><code class="blue_P4bS">number?</code><span class="inlineDescription_G7Er">-- <span>
 <p>How much to subtract. Defaults to <code>1</code>.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">number</code><span class="inlineDescription_G7Er">-- <span>
 <p>The new value.</p>
@@ -239,14 +239,14 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
   Subtracts a number from this node's value and returns the new total.
   Throws on the client.
 </p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="toggle"><code style="text-decoration:none">toggle</code><a href="#toggle" class="hash-link" aria-label="Direct link to toggle" title="Direct link to toggle" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L449"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">toggle</code><code>(</code><code>) → </code><code class="blue_P4bS">boolean</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="toggle"><code style="text-decoration:none">toggle</code><a href="#toggle" class="hash-link" aria-label="Direct link to toggle" title="Direct link to toggle" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L452"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">toggle</code><code>(</code><code>) → </code><code class="blue_P4bS">boolean</code><span class="inlineDescription_G7Er">-- <span>
 <p>The new value.</p>
 </span></span></div><div>
 <p>
   Flips a boolean and returns the new value. A missing value counts as
   <code>false</code>. Throws on the client.
 </p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="reset"><code style="text-decoration:none">reset</code><a href="#reset" class="hash-link" aria-label="Direct link to reset" title="Direct link to reset" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L474"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">reset</code><code>(</code><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="reset"><code style="text-decoration:none">reset</code><a href="#reset" class="hash-link" aria-label="Direct link to reset" title="Direct link to reset" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L477"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">reset</code><code>(</code><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
 <p>The new value.</p>
 </span></span></div><div>
 <p>
@@ -256,7 +256,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
 </p>
 <pre class="language-lua"><code class="language-lua">S<span class="token punctuation">.</span>stats<span class="token punctuation">.</span><span class="token function">reset</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="fetch"><code style="text-decoration:none">fetch</code><a href="#fetch" class="hash-link" aria-label="Direct link to fetch" title="Direct link to fetch" translate="no">​</a></h3><span class="badge_Ba2I" style="color:#f1c40f"><span class="badgeTooltip_cWXP">This is a yielding function. When called, it will pause the Lua thread that called the function until a result is ready to be returned, without interrupting other scripts.</span><span class="badgeToolTipTail_H9D_"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#f1c40f" role="img" aria-label="This is a yielding function. When called, it will pause the Lua thread that called the function until a result is ready to be returned, without interrupting other scripts."><path d="M96.4 11.9c-1.4-2.5-4-4-6.9-4H10.8c-2.9 0-5.4 1.5-6.9 4-1.4 2.5-1.4 5.5 0 7.9L43.3 88c1.4 2.5 4 4 6.9 4 2.9 0 5.4-1.5 6.9-4l39.3-68.2c1.4-2.4 1.4-5.4 0-7.9zM46.3 54.5c1.1-1.1 2.3-1.6 3.8-1.6s2.8.5 3.8 1.6c1.1 1.1 1.6 2.3 1.6 3.8s-.5 2.8-1.6 3.8c-1.1 1.1-2.3 1.6-3.8 1.6s-2.8-.5-3.8-1.6c-1.1-1.1-1.6-2.3-1.6-3.8.1-1.5.6-2.8 1.6-3.8zm-.5-4.9V21.8h8.8v27.8h-8.8z"></path></svg> <!-- -->Yields</span></span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L505"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">fetch</code><code>(</code><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="fetch"><code style="text-decoration:none">fetch</code><a href="#fetch" class="hash-link" aria-label="Direct link to fetch" title="Direct link to fetch" translate="no">​</a></h3><span class="badge_Ba2I" style="color:#f1c40f"><span class="badgeTooltip_cWXP">This is a yielding function. When called, it will pause the Lua thread that called the function until a result is ready to be returned, without interrupting other scripts.</span><span class="badgeToolTipTail_H9D_"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#f1c40f" role="img" aria-label="This is a yielding function. When called, it will pause the Lua thread that called the function until a result is ready to be returned, without interrupting other scripts."><path d="M96.4 11.9c-1.4-2.5-4-4-6.9-4H10.8c-2.9 0-5.4 1.5-6.9 4-1.4 2.5-1.4 5.5 0 7.9L43.3 88c1.4 2.5 4 4 6.9 4 2.9 0 5.4-1.5 6.9-4l39.3-68.2c1.4-2.4 1.4-5.4 0-7.9zM46.3 54.5c1.1-1.1 2.3-1.6 3.8-1.6s2.8.5 3.8 1.6c1.1 1.1 1.6 2.3 1.6 3.8s-.5 2.8-1.6 3.8c-1.1 1.1-2.3 1.6-3.8 1.6s-2.8-.5-3.8-1.6c-1.1-1.1-1.6-2.3-1.6-3.8.1-1.5.6-2.8 1.6-3.8zm-.5-4.9V21.8h8.8v27.8h-8.8z"></path></svg> <!-- -->Yields</span></span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L508"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">fetch</code><code>(</code><code>) → </code><code class="blue_P4bS">T</code><span class="inlineDescription_G7Er">-- <span>
 <p>The server's current value.</p>
 </span></span></div><div>
 <p>
@@ -271,7 +271,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
 </p>
 <pre class="language-lua"><code class="language-lua"><span class="token keyword">local</span> ok<span class="token punctuation">,</span> coins <span class="token operator">=</span> <span class="token function">pcall</span><span class="token punctuation">(</span>C<span class="token punctuation">.</span>coins<span class="token punctuation">.</span>fetch<span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="child"><code style="text-decoration:none">child</code><a href="#child" class="hash-link" aria-label="Direct link to child" title="Direct link to child" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L526"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">child</code><code>(</code><div class="inset_uKQm"><div><code>Key<!-- -->: </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="child"><code style="text-decoration:none">child</code><a href="#child" class="hash-link" aria-label="Direct link to child" title="Direct link to child" translate="no">​</a></h3><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L529"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">child</code><code>(</code><div class="inset_uKQm"><div><code>Key<!-- -->: </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The key of the child.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">Node</code></div><div>
 <p>
@@ -280,19 +280,19 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
 </p>
 <pre class="language-lua"><code class="language-lua">S<span class="token punctuation">.</span>items<span class="token punctuation">.</span><span class="token function">child</span><span class="token punctuation">(</span><span class="token string">"size"</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">get</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="has"><code style="text-decoration:none">has</code><a href="#has" class="hash-link" aria-label="Direct link to has" title="Direct link to has" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L541"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">has</code><code>(</code><div class="inset_uKQm"><div><code>Key<!-- -->: </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="has"><code style="text-decoration:none">has</code><a href="#has" class="hash-link" aria-label="Direct link to has" title="Direct link to has" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L544"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">has</code><code>(</code><div class="inset_uKQm"><div><code>Key<!-- -->: </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The key to look for.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">boolean</code></div><div>
 <p>Returns whether a key exists in this map or array.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="keys"><code style="text-decoration:none">keys</code><a href="#keys" class="hash-link" aria-label="Direct link to keys" title="Direct link to keys" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L554"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">keys</code><code>(</code><code>) → </code><code class="purple_ieR2">{</code><code class="blue_P4bS">any</code><code class="purple_ieR2">}</code></div><div>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="keys"><code style="text-decoration:none">keys</code><a href="#keys" class="hash-link" aria-label="Direct link to keys" title="Direct link to keys" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L557"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">keys</code><code>(</code><code>) → </code><code class="purple_ieR2">{</code><code class="blue_P4bS">any</code><code class="purple_ieR2">}</code></div><div>
 <p>Returns every key in this map or array.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="values"><code style="text-decoration:none">values</code><a href="#values" class="hash-link" aria-label="Direct link to values" title="Direct link to values" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L573"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">values</code><code>(</code><code>) → </code><code class="purple_ieR2">{</code><code class="blue_P4bS">any</code><code class="purple_ieR2">}</code></div><div>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="values"><code style="text-decoration:none">values</code><a href="#values" class="hash-link" aria-label="Direct link to values" title="Direct link to values" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L576"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">values</code><code>(</code><code>) → </code><code class="purple_ieR2">{</code><code class="blue_P4bS">any</code><code class="purple_ieR2">}</code></div><div>
 <p>Returns every value in this map or array.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="size"><code style="text-decoration:none">size</code><a href="#size" class="hash-link" aria-label="Direct link to size" title="Direct link to size" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L592"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">size</code><code>(</code><code>) → </code><code class="blue_P4bS">number</code></div><div>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="size"><code style="text-decoration:none">size</code><a href="#size" class="hash-link" aria-label="Direct link to size" title="Direct link to size" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L595"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">size</code><code>(</code><code>) → </code><code class="blue_P4bS">number</code></div><div>
 <p>Returns how many entries this map or array has.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="clear"><code style="text-decoration:none">clear</code><a href="#clear" class="hash-link" aria-label="Direct link to clear" title="Direct link to clear" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L610"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">clear</code><code>(</code><code>) → </code><code>(</code><code>)</code></div><div>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="clear"><code style="text-decoration:none">clear</code><a href="#clear" class="hash-link" aria-label="Direct link to clear" title="Direct link to clear" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L613"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">clear</code><code>(</code><code>) → </code><code>(</code><code>)</code></div><div>
 <p>Removes every entry from this map or array. Throws on the client.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="insert"><code style="text-decoration:none">insert</code><a href="#insert" class="hash-link" aria-label="Direct link to insert" title="Direct link to insert" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L627"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">insert</code><code>(</code><div class="inset_uKQm"><div><code>Key<!-- -->: </code><code class="blue_P4bS">any</code><code>,</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="insert"><code style="text-decoration:none">insert</code><a href="#insert" class="hash-link" aria-label="Direct link to insert" title="Direct link to insert" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#925FB9;color:#925FB9">Maps and arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L630"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">insert</code><code>(</code><div class="inset_uKQm"><div><code>Key<!-- -->: </code><code class="blue_P4bS">any</code><code>,</code><span class="inlineDescription_G7Er">-- <span>
 <p>The key to set.</p>
 </span></span></div><div><code>Value<!-- -->: </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The value to store.</p>
@@ -300,7 +300,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
 <p>Sets one key in this map. Throws on the client. Arrays use <a href="/Strata/api/State#insertAt">State.insertAt</a> and <a href="/Strata/api/State#addNext">State.addNext</a> instead.</p>
 <pre class="language-lua"><code class="language-lua">S<span class="token punctuation">.</span>items<span class="token punctuation">.</span><span class="token function">insert</span><span class="token punctuation">(</span><span class="token string">"sword_001"</span><span class="token punctuation">,</span> <span class="token punctuation">{</span> damage <span class="token operator">=</span> <span class="token number">12</span> <span class="token punctuation">}</span><span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="remove"><code style="text-decoration:none">remove</code><a href="#remove" class="hash-link" aria-label="Direct link to remove" title="Direct link to remove" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Maps</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L658"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">remove</code><code>(</code><div class="inset_uKQm"><div><code>Key<!-- -->: </code><code class="blue_P4bS">string</code><code class="op_lSLc"> | </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="remove"><code style="text-decoration:none">remove</code><a href="#remove" class="hash-link" aria-label="Direct link to remove" title="Direct link to remove" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Maps</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L661"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">remove</code><code>(</code><div class="inset_uKQm"><div><code>Key<!-- -->: </code><code class="blue_P4bS">string</code><code class="op_lSLc"> | </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The map key to remove (not a numeric array index).</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The value that was removed, or <code>nil</code> if the key was missing.</p>
@@ -309,74 +309,74 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
 <p>
   For <strong>arrays</strong>, pass a string key only if the array is being used as a map.
   Numeric indices on array-like tables must use <a href="/Strata/api/State#removeAt">State.removeAt</a> or
-  <a href="/Strata/api/State#removeLast">State.removeLast</a> — removing by number would leave a gap in the sequence.
+  <a href="/Strata/api/State#removeLast">State.removeLast</a> - removing by number would leave a gap in the sequence.
 </p>
 <pre class="language-lua"><code class="language-lua">S<span class="token punctuation">.</span>items<span class="token punctuation">.</span><span class="token function">remove</span><span class="token punctuation">(</span><span class="token string">"sword_001"</span><span class="token punctuation">)</span> <span class="token comment">-- map</span>
 S<span class="token punctuation">.</span>inventory<span class="token punctuation">.</span><span class="token function">removeAt</span><span class="token punctuation">(</span><span class="token number">2</span><span class="token punctuation">)</span> <span class="token comment">-- array</span>
 S<span class="token punctuation">.</span>inventory<span class="token punctuation">.</span><span class="token function">removeLast</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token comment">-- array</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="addNext"><code style="text-decoration:none">addNext</code><a href="#addNext" class="hash-link" aria-label="Direct link to addNext" title="Direct link to addNext" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L683"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">addNext</code><code>(</code><div class="inset_uKQm"><div><code>Value<!-- -->: </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="addNext"><code style="text-decoration:none">addNext</code><a href="#addNext" class="hash-link" aria-label="Direct link to addNext" title="Direct link to addNext" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L686"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">addNext</code><code>(</code><div class="inset_uKQm"><div><code>Value<!-- -->: </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The value to add.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">number</code><span class="inlineDescription_G7Er">-- <span>
 <p>The new length.</p>
 </span></span></div><div>
 <p>Adds a value to the end of this array. Throws on the client.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="removeLast"><code style="text-decoration:none">removeLast</code><a href="#removeLast" class="hash-link" aria-label="Direct link to removeLast" title="Direct link to removeLast" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L699"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">removeLast</code><code>(</code><code>) → </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="removeLast"><code style="text-decoration:none">removeLast</code><a href="#removeLast" class="hash-link" aria-label="Direct link to removeLast" title="Direct link to removeLast" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L702"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">removeLast</code><code>(</code><code>) → </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The removed value, or <code>nil</code> if the array is empty.</p>
 </span></span></div><div>
 <p>Removes and returns the last value of this array. Throws on the client.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="insertAt"><code style="text-decoration:none">insertAt</code><a href="#insertAt" class="hash-link" aria-label="Direct link to insertAt" title="Direct link to insertAt" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L720"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">insertAt</code><code>(</code><div class="inset_uKQm"><div><code>Index<!-- -->: </code><code class="blue_P4bS">number</code><code>,</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="insertAt"><code style="text-decoration:none">insertAt</code><a href="#insertAt" class="hash-link" aria-label="Direct link to insertAt" title="Direct link to insertAt" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L723"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">insertAt</code><code>(</code><div class="inset_uKQm"><div><code>Index<!-- -->: </code><code class="blue_P4bS">number</code><code>,</code><span class="inlineDescription_G7Er">-- <span>
 <p>The position to insert at.</p>
 </span></span></div><div><code>Value<!-- -->: </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The value to insert.</p>
 </span></span></div></div><code>) → </code><code>(</code><code>)</code></div><div>
 <p>Inserts a value into this array and shifts everything after it. Throws on the client.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="removeAt"><code style="text-decoration:none">removeAt</code><a href="#removeAt" class="hash-link" aria-label="Direct link to removeAt" title="Direct link to removeAt" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L737"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">removeAt</code><code>(</code><div class="inset_uKQm"><div><code>Index<!-- -->: </code><code class="blue_P4bS">number</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="removeAt"><code style="text-decoration:none">removeAt</code><a href="#removeAt" class="hash-link" aria-label="Direct link to removeAt" title="Direct link to removeAt" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#218c74;color:#218c74">Arrays</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L740"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">removeAt</code><code>(</code><div class="inset_uKQm"><div><code>Index<!-- -->: </code><code class="blue_P4bS">number</code><span class="inlineDescription_G7Er">-- <span>
 <p>The position to remove.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The removed value.</p>
 </span></span></div><div>
 <p>Removes the value at a position in this array. Throws on the client.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="isLoaded"><code style="text-decoration:none">isLoaded</code><a href="#isLoaded" class="hash-link" aria-label="Direct link to isLoaded" title="Direct link to isLoaded" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L759"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">isLoaded</code><code>(</code><code>) → </code><code class="blue_P4bS">boolean</code></div><div>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="isLoaded"><code style="text-decoration:none">isLoaded</code><a href="#isLoaded" class="hash-link" aria-label="Direct link to isLoaded" title="Direct link to isLoaded" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L762"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">isLoaded</code><code>(</code><code>) → </code><code class="blue_P4bS">boolean</code></div><div>
 <p>Returns whether this session is still active.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="save"><code style="text-decoration:none">save</code><a href="#save" class="hash-link" aria-label="Direct link to save" title="Direct link to save" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L770"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">save</code><code>(</code><code>) → </code><code>(</code><code>)</code></div><div>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="save"><code style="text-decoration:none">save</code><a href="#save" class="hash-link" aria-label="Direct link to save" title="Direct link to save" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L773"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">save</code><code>(</code><code>) → </code><code>(</code><code>)</code></div><div>
 <p>Saves the session now instead of waiting for the next save. Does nothing on the client.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="endSession"><code style="text-decoration:none">endSession</code><a href="#endSession" class="hash-link" aria-label="Direct link to endSession" title="Direct link to endSession" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L783"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">endSession</code><code>(</code><code>) → </code><code>(</code><code>)</code></div><div>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="endSession"><code style="text-decoration:none">endSession</code><a href="#endSession" class="hash-link" aria-label="Direct link to endSession" title="Direct link to endSession" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L786"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">endSession</code><code>(</code><code>) → </code><code>(</code><code>)</code></div><div>
 <p>Ends the session. The player is kicked if <code>kickOnSessionEnd</code> is on. Does nothing on the client.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="replicate"><code style="text-decoration:none">replicate</code><a href="#replicate" class="hash-link" aria-label="Direct link to replicate" title="Direct link to replicate" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L797"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">replicate</code><code>(</code><div class="inset_uKQm"><div><code>Target<!-- -->: </code><code class="blue_P4bS"><a style="text-decoration:underline;color:inherit" href="https://developer.roblox.com/en-us/api-reference/class/Player" target="_blank" rel="noopener noreferrer">Player?<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound" style="color:gray;vertical-align:middle;margin-left:2px"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg></a></code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="replicate"><code style="text-decoration:none">replicate</code><a href="#replicate" class="hash-link" aria-label="Direct link to replicate" title="Direct link to replicate" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L800"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">replicate</code><code>(</code><div class="inset_uKQm"><div><code>Target<!-- -->: </code><code class="blue_P4bS"><a style="text-decoration:underline;color:inherit" href="https://developer.roblox.com/en-us/api-reference/class/Player" target="_blank" rel="noopener noreferrer">Player?<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound" style="color:gray;vertical-align:middle;margin-left:2px"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg></a></code><span class="inlineDescription_G7Er">-- <span>
 <p>Who to send to. Defaults to the session owner.</p>
 </span></span></div></div><code>) → </code><code>(</code><code>)</code></div><div>
 <p>Sends a full snapshot to the client now. Does nothing on the client.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="getSessionInfo"><code style="text-decoration:none">getSessionInfo</code><a href="#getSessionInfo" class="hash-link" aria-label="Direct link to getSessionInfo" title="Direct link to getSessionInfo" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L816"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">getSessionInfo</code><code>(</code><code>) → </code><code class="blue_P4bS"><a style="text-decoration:underline;color:inherit" href="/Strata/api/Strata#SessionInfo">SessionInfo?</a></code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="getSessionInfo"><code style="text-decoration:none">getSessionInfo</code><a href="#getSessionInfo" class="hash-link" aria-label="Direct link to getSessionInfo" title="Direct link to getSessionInfo" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L819"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">getSessionInfo</code><code>(</code><code>) → </code><code class="blue_P4bS"><a style="text-decoration:underline;color:inherit" href="/Strata/api/Strata#SessionInfo">SessionInfo?</a></code><span class="inlineDescription_G7Er">-- <span>
 <p><code>nil</code> if the session is not active.</p>
 </span></span></div><div>
 <p>Returns details about this session.</p>
 <pre class="language-lua"><code class="language-lua"><span class="token keyword">local</span> Info <span class="token operator">=</span> S<span class="token punctuation">.</span><span class="token function">getSessionInfo</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
 <span class="token function">print</span><span class="token punctuation">(</span>Info<span class="token punctuation">.</span>UserId<span class="token punctuation">,</span> Info<span class="token punctuation">.</span>LoadedAt<span class="token punctuation">,</span> Info<span class="token punctuation">.</span>LastSaveAt<span class="token punctuation">)</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="getMeta"><code style="text-decoration:none">getMeta</code><a href="#getMeta" class="hash-link" aria-label="Direct link to getMeta" title="Direct link to getMeta" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L832"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">getMeta</code><code>(</code><div class="inset_uKQm"><div><code>MetaKey<!-- -->: </code><code class="blue_P4bS">string?</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="getMeta"><code style="text-decoration:none">getMeta</code><a href="#getMeta" class="hash-link" aria-label="Direct link to getMeta" title="Direct link to getMeta" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L835"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">getMeta</code><code>(</code><div class="inset_uKQm"><div><code>MetaKey<!-- -->: </code><code class="blue_P4bS">string?</code><span class="inlineDescription_G7Er">-- <span>
 <p>The key to read. Omit it to get a copy of all metadata.</p>
 </span></span></div></div><code>) → </code><code class="blue_P4bS">any</code></div><div>
 <p>Reads from the metadata stored beside your data. Metadata is saved with the profile but is not part of your template.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="setMeta"><code style="text-decoration:none">setMeta</code><a href="#setMeta" class="hash-link" aria-label="Direct link to setMeta" title="Direct link to setMeta" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L848"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">setMeta</code><code>(</code><div class="inset_uKQm"><div><code>MetaKey<!-- -->: </code><code class="blue_P4bS">string</code><code>,</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="setMeta"><code style="text-decoration:none">setMeta</code><a href="#setMeta" class="hash-link" aria-label="Direct link to setMeta" title="Direct link to setMeta" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L851"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">setMeta</code><code>(</code><div class="inset_uKQm"><div><code>MetaKey<!-- -->: </code><code class="blue_P4bS">string</code><code>,</code><span class="inlineDescription_G7Er">-- <span>
 <p>The key to write.</p>
 </span></span></div><div><code>Value<!-- -->: </code><code class="blue_P4bS">any</code><span class="inlineDescription_G7Er">-- <span>
 <p>The value to store. Must be JSON-compatible.</p>
 </span></span></div></div><code>) → </code><code>(</code><code>)</code></div><div>
 <p>Writes to the metadata stored beside your data.</p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="getPath"><code style="text-decoration:none">getPath</code><a href="#getPath" class="hash-link" aria-label="Direct link to getPath" title="Direct link to getPath" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff5252;color:#ff5252">Debug</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L870"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">getPath</code><code>(</code><code>) → </code><code class="purple_ieR2">{</code><code class="blue_P4bS">any</code><code class="purple_ieR2">}</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="getPath"><code style="text-decoration:none">getPath</code><a href="#getPath" class="hash-link" aria-label="Direct link to getPath" title="Direct link to getPath" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff5252;color:#ff5252">Debug</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L873"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">getPath</code><code>(</code><code>) → </code><code class="purple_ieR2">{</code><code class="blue_P4bS">any</code><code class="purple_ieR2">}</code><span class="inlineDescription_G7Er">-- <span>
 <p>A shallow copy of the path array. Empty at the root.</p>
 </span></span></div><div>
 <p>Returns the path segments from the vault root to this node.</p>
 <p>Useful when writing generic helpers or logging which field changed.</p>
 <pre class="language-lua"><code class="language-lua"><span class="token function">print</span><span class="token punctuation">(</span>table<span class="token punctuation">.</span><span class="token function">concat</span><span class="token punctuation">(</span>S<span class="token punctuation">.</span>stats<span class="token punctuation">.</span>level<span class="token punctuation">.</span><span class="token function">getPath</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">,</span> <span class="token string">"."</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token comment">-- "stats.level"</span>
 </code></pre>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="getKey"><code style="text-decoration:none">getKey</code><a href="#getKey" class="hash-link" aria-label="Direct link to getKey" title="Direct link to getKey" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><span class="docTag__6UZ" style="border-color:#ff5252;color:#ff5252">Debug</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L884"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">getKey</code><code>(</code><code>) → </code><code class="blue_P4bS">string</code></div><div>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="getKey"><code style="text-decoration:none">getKey</code><a href="#getKey" class="hash-link" aria-label="Direct link to getKey" title="Direct link to getKey" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff793f;color:#ff793f">Root only</span><span class="docTag__6UZ" style="border-color:#ff5252;color:#ff5252">Debug</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L887"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">getKey</code><code>(</code><code>) → </code><code class="blue_P4bS">string</code></div><div>
 <p>
   Returns the session key this node belongs to (e.g. <code>"Player_123"</code> or an
   incognito key when that mode is on).
 </p>
-</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="debugDump"><code style="text-decoration:none">debugDump</code><a href="#debugDump" class="hash-link" aria-label="Direct link to debugDump" title="Direct link to debugDump" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff5252;color:#ff5252">Debug</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L902"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">debugDump</code><code>(</code><div class="inset_uKQm"><div><code>Label<!-- -->: </code><code class="blue_P4bS">string?</code><span class="inlineDescription_G7Er">-- <span>
+</div><div class="divider_rE5g"></div><h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="debugDump"><code style="text-decoration:none">debugDump</code><a href="#debugDump" class="hash-link" aria-label="Direct link to debugDump" title="Direct link to debugDump" translate="no">​</a></h3><span class="docTag__6UZ" style="border-color:#ff5252;color:#ff5252">Debug</span><div class="repositoryDetailsContainer_BPdw"><a class="sourceButton_sEho" href="https://github.com/soggybird0/Strata/blob/master/src/State.luau#L905"><div class="sourceButtonText_Vh0m">&lt;/&gt;</div></a></div><div class="memberString_GwaU"><code>State<!-- -->.</code><code class="green_DgR4">debugDump</code><code>(</code><div class="inset_uKQm"><div><code>Label<!-- -->: </code><code class="blue_P4bS">string?</code><span class="inlineDescription_G7Er">-- <span>
 <p>Optional prefix for the printed line.</p>
 </span></span></div></div><code>) → </code><code>(</code><code>)</code></div><div>
 <p>
@@ -400,7 +400,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             ],
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 255,
+                &quot;line&quot;: 258,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -419,7 +419,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Tables&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 271,
+                &quot;line&quot;: 274,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -441,7 +441,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             ],
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 293,
+                &quot;line&quot;: 296,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -463,7 +463,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             ],
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 326,
+                &quot;line&quot;: 329,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -483,7 +483,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Tables&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 345,
+                &quot;line&quot;: 348,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -505,7 +505,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             ],
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 372,
+                &quot;line&quot;: 375,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -527,7 +527,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             ],
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 408,
+                &quot;line&quot;: 411,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -549,7 +549,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             ],
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 433,
+                &quot;line&quot;: 436,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -565,7 +565,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             ],
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 449,
+                &quot;line&quot;: 452,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -581,7 +581,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             ],
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 474,
+                &quot;line&quot;: 477,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -598,7 +598,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;yields&quot;: true,
             &quot;source&quot;: {
-                &quot;line&quot;: 505,
+                &quot;line&quot;: 508,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -620,7 +620,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             ],
             &quot;function_type&quot;: &quot;static&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 526,
+                &quot;line&quot;: 529,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -645,7 +645,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Maps and arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 541,
+                &quot;line&quot;: 544,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -664,7 +664,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Maps and arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 554,
+                &quot;line&quot;: 557,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -683,7 +683,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Maps and arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 573,
+                &quot;line&quot;: 576,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -702,7 +702,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Maps and arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 592,
+                &quot;line&quot;: 595,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -716,7 +716,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Maps and arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 610,
+                &quot;line&quot;: 613,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -741,13 +741,13 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Maps and arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 627,
+                &quot;line&quot;: 630,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
         {
             &quot;name&quot;: &quot;remove&quot;,
-            &quot;desc&quot;: &quot;Removes one key from this map. Throws on the client.\n\nFor **arrays**, pass a string key only if the array is being used as a map.\nNumeric indices on array-like tables must use [State.removeAt] or\n[State.removeLast] — removing by number would leave a gap in the sequence.\n\n```lua\nS.items.remove(\&quot;sword_001\&quot;) -- map\nS.inventory.removeAt(2) -- array\nS.inventory.removeLast() -- array\n```&quot;,
+            &quot;desc&quot;: &quot;Removes one key from this map. Throws on the client.\n\nFor **arrays**, pass a string key only if the array is being used as a map.\nNumeric indices on array-like tables must use [State.removeAt] or\n[State.removeLast] - removing by number would leave a gap in the sequence.\n\n```lua\nS.items.remove(\&quot;sword_001\&quot;) -- map\nS.inventory.removeAt(2) -- array\nS.inventory.removeLast() -- array\n```&quot;,
             &quot;params&quot;: [
                 {
                     &quot;name&quot;: &quot;Key&quot;,
@@ -766,7 +766,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Maps&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 658,
+                &quot;line&quot;: 661,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -791,7 +791,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 683,
+                &quot;line&quot;: 686,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -810,7 +810,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 699,
+                &quot;line&quot;: 702,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -835,7 +835,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 720,
+                &quot;line&quot;: 723,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -860,7 +860,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Arrays&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 737,
+                &quot;line&quot;: 740,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -879,7 +879,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Root only&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 759,
+                &quot;line&quot;: 762,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -893,7 +893,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Root only&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 770,
+                &quot;line&quot;: 773,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -907,7 +907,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Root only&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 783,
+                &quot;line&quot;: 786,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -927,7 +927,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Root only&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 797,
+                &quot;line&quot;: 800,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -946,7 +946,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Root only&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 816,
+                &quot;line&quot;: 819,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -971,7 +971,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Root only&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 832,
+                &quot;line&quot;: 835,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -996,7 +996,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Root only&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 848,
+                &quot;line&quot;: 851,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -1015,7 +1015,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Debug&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 870,
+                &quot;line&quot;: 873,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -1035,7 +1035,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Debug&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 884,
+                &quot;line&quot;: 887,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         },
@@ -1055,7 +1055,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
                 &quot;Debug&quot;
             ],
             &quot;source&quot;: {
-                &quot;line&quot;: 902,
+                &quot;line&quot;: 905,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         }
@@ -1066,7 +1066,7 @@ S<span class="token punctuation">.</span>stats<span class="token punctuation">.<
             &quot;desc&quot;: &quot;A signal that fires when this node&#x27;s value changes. Unlike [State.observe]\nit does not fire for the current value on connect.\n\nIt&#x27;s a real object, so it uses method syntax.\n\n```lua\nlocal Connection = S.coins.changed:connect(function(New, Old)\n\tprint(New, \&quot;was\&quot;, Old)\nend)\n\nS.coins.changed:once(function(New) end)\nlocal New, Old = S.coins.changed:wait()\n```&quot;,
             &quot;lua_type&quot;: &quot;Signal&quot;,
             &quot;source&quot;: {
-                &quot;line&quot;: 203,
+                &quot;line&quot;: 204,
                 &quot;path&quot;: &quot;src/State.luau&quot;
             }
         }

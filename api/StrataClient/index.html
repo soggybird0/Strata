@@ -8,7 +8,7 @@ player&#x27;s data. It has the same [State] surface as the server, but anything
 that writes throws. Change data on the server and let replication do the
 rest.
 
-Get it from the Strata module as `Data.client`.
+Get it from [Strata.init] as `Data.client`.
 
 ```lua
 local Data = require(game.ReplicatedStorage.Data).client
@@ -25,7 +25,7 @@ player&#x27;s data. It has the same [State] surface as the server, but anything
 that writes throws. Change data on the server and let replication do the
 rest.
 
-Get it from the Strata module as `Data.client`.
+Get it from [Strata.init] as `Data.client`.
 
 ```lua
 local Data = require(game.ReplicatedStorage.Data).client
@@ -38,8 +38,8 @@ if C then
 	end)
 end
 ```"><link data-rh="true" rel="canonical" href="https://soggybird0.github.io/Strata/api/StrataClient"><link data-rh="true" rel="alternate" href="https://soggybird0.github.io/Strata/api/StrataClient" hreflang="en"><link data-rh="true" rel="alternate" href="https://soggybird0.github.io/Strata/api/StrataClient" hreflang="x-default"><link rel="stylesheet" href="/Strata/assets/css/styles.5ec48d9a.css">
-<script src="/Strata/assets/js/runtime~main.63edaba7.js" defer="defer"></script>
-<script src="/Strata/assets/js/main.d6ba23c4.js" defer="defer"></script>
+<script src="/Strata/assets/js/runtime~main.9b5a40e2.js" defer="defer"></script>
+<script src="/Strata/assets/js/main.9dc43647.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -52,7 +52,7 @@ end
   that writes throws. Change data on the server and let replication do the
   rest.
 </p>
-<p>Get it from the Strata module as <code>Data.client</code>.</p>
+<p>Get it from <a href="/Strata/api/Strata#init">Strata.init</a> as <code>Data.client</code>.</p>
 <pre class="language-lua"><code class="language-lua"><span class="token keyword">local</span> Data <span class="token operator">=</span> <span class="token function">require</span><span class="token punctuation">(</span>game<span class="token punctuation">.</span>ReplicatedStorage<span class="token punctuation">.</span>Data<span class="token punctuation">)</span><span class="token punctuation">.</span>client
 
 <span class="token keyword">local</span> C <span class="token operator">=</span> Data<span class="token punctuation">:</span><span class="token function">loadVault</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token comment">-- yields until the first replica arrives</span>
@@ -84,7 +84,7 @@ end
     &quot;functions&quot;: [
         {
             &quot;name&quot;: &quot;Open&quot;,
-            &quot;desc&quot;: &quot;Opens the client side of a store. Called when the Strata module is invoked.&quot;,
+            &quot;desc&quot;: &quot;Opens the client side of a store. Called by [Strata.init].&quot;,
             &quot;params&quot;: [
                 {
                     &quot;name&quot;: &quot;Options&quot;,
@@ -213,7 +213,7 @@ end
     ],
     &quot;types&quot;: [],
     &quot;name&quot;: &quot;StrataClient&quot;,
-    &quot;desc&quot;: &quot;The client side of a Strata store: a read-only replica of the local\nplayer&#x27;s data. It has the same [State] surface as the server, but anything\nthat writes throws. Change data on the server and let replication do the\nrest.\n\nGet it from the Strata module as `Data.client`.\n\n```lua\nlocal Data = require(game.ReplicatedStorage.Data).client\n\nlocal C = Data:loadVault() -- yields until the first replica arrives\nif C then\n\tprint(C.coins.get())\n\tC.coins.observe(function(coins)\n\t\tCoinLabel.Text = tostring(coins)\n\tend)\nend\n```&quot;,
+    &quot;desc&quot;: &quot;The client side of a Strata store: a read-only replica of the local\nplayer&#x27;s data. It has the same [State] surface as the server, but anything\nthat writes throws. Change data on the server and let replication do the\nrest.\n\nGet it from [Strata.init] as `Data.client`.\n\n```lua\nlocal Data = require(game.ReplicatedStorage.Data).client\n\nlocal C = Data:loadVault() -- yields until the first replica arrives\nif C then\n\tprint(C.coins.get())\n\tC.coins.observe(function(coins)\n\t\tCoinLabel.Text = tostring(coins)\n\tend)\nend\n```&quot;,
     &quot;realm&quot;: [
         &quot;Client&quot;
     ],
